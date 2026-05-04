@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24 Free Open Source AI Tools</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f172a, #020617);
+            color: white;
+            min-height: 100vh;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: auto;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, #38bdf8, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .search-box {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .search-box input {
+            width: 100%;
+            max-width: 500px;
+            padding: 15px 20px;
+            border-radius: 15px;
+            border: none;
+            outline: none;
+            background: rgba(255, 255, 255, 0.08);
+            color: white;
+            font-size: 1rem;
+            backdrop-filter: blur(15px);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 25px;
+            padding: 25px;
+            transition: 0.4s ease;
+            backdrop-filter: blur(20px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.08), transparent 60%);
+            transform: rotate(25deg);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #38bdf8;
+            box-shadow: 0 15px 40px rgba(56, 189, 248, 0.15);
+        }
+
+        .card h2 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            line-height: 1.7;
+            position: relative;
+            z-index: 2;
+        }
+
+        .links {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 2;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 10px 16px;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .website {
+            background: #0ea5e9;
+            color: white;
+        }
+
+        .github {
+            background: #8b5cf6;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        .developer-footer {
+            margin-top: 80px;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            text-align: center;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 25px;
+            backdrop-filter: blur(15px);
+        }
+
+        .developer-footer h3 {
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+            color: #38bdf8;
+        }
+
+        .developer-footer p {
+            color: #cbd5e1;
+            margin-bottom: 12px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .social-links a {
+            text-decoration: none;
+            color: white;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 10px 18px;
+            border-radius: 12px;
+            transition: 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: #38bdf8;
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        @media(max-width:768px) {
+            body {
+                padding: 20px;
+            }
+
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="hero">
+            <h1>Free Open Source AI Tools</h1>
+            <p>Explore powerful AI tools with official website links and GitHub repositories in a premium modern UI.</p>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search AI tools...">
+        </div>
+
+        <div class="grid" id="toolGrid">
+
+            <div class="card">
+                <h2>In-Browser AI Chat</h2>
+                <p>Chat with AI for free, directly in your browser. This tool uses
+                    WebLLM to run open-source language models locally on your device
+                    via WebGPU hardware acceleration. No signup, no API keys, no
+                    server calls, and no data leaves your browser — ever. Choose
+                    from 14 models ranging from ultra-light 135M to powerful
+                    8B-parameter models, configure a custom system prompt and
+                    temperature, and start chatting instantly. Your conversations
+                    are never stored, transmitted, or read by anyone.</p>
+                <div class="links">
+                    <a href="https://webllm.mlc.ai/" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/mlc-ai/web-llm" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>AI Vision Detector</h2>
+                <p>Real-time AI vision detection powered by Google MediaPipe — the same technology used in Google Meet,
+                    YouTube, and Android. Detect faces, hands, body poses, and objects using your webcam or uploaded
+                    images. All processing runs locally in your browser via WebAssembly and WebGL. No signup, no server,
+                    no API calls. Your camera feed never leaves your device..</p>
+                <div class="links">
+                    <a href="https://vision.google.com" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/google/mediapipe" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <h2>Free AI Text Humanizer</h2>
+                <p>Convert robotic AI-generated text into natural, human-like writing with our AI Text Humanizer. This
+                    tool expands contractions, adds academic transitions, replaces words with sophisticated synonyms,
+                    and restructures sentences to make your content sound more authentic and help avoid AI detection.
+                    All processing happens locally in your browser for complete privacy..</p>
+                <div class="links">
+                    <a href="https://ai-text-humanizer-app-by-dada.streamlit.app/" target="_blank"
+                        class="btn website">Website</a>
+                    <a href="https://github.com/DadaNanjesha/AI-Text-Humanizer-App" target="_blank"
+                        class="btn github">GitHub</a>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <h2>Free Text to Speech</h2>
+                <p>Type or paste any text and instantly convert it to natural-sounding speech using Kokoro, an
+                    open-weight 82-million parameter AI voice model. Choose from 28 English voices across American and
+                    British accents with male and female options, and adjust speaking speed from 0.5x to 2x. Everything
+                    runs locally in your browser using WebAssembly — no signup, no server, no API calls. Your text never
+                    leaves your device. </p>
+                <div class="links">
+                    <a href="https://huggingface.co/hexgrad/Kokoro-82M" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/hexgrad/kokoro" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+
+
+            <div class="card">
+                <h2>AI Content Detector</h2>
+                <p>Paste any text and get an instant probability score of whether it was written by AI or a human. Uses
+                    a RoBERTa-based classifier model trained by OpenAI, running entirely in your browser via
+                    Transformers.js. No signup, no server, no API calls. Your text stays on your device.</p>
+                <div class="links">
+                    <a href="https://huggingface.co/docs/transformers.js/index" target="_blank"
+                        class="btn website">Website</a>
+                    <a href="https://github.com/huggingface/transformers.js" target="_blank"
+                        class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>AI Tokens Counter</h2>
+                <p>Paste or type any text and instantly see the exact token count for OpenAI models (GPT-4o, GPT-4.1,
+                    GPT-5, o1, o3, o4-mini) or get a close estimate for Claude, Gemini, and Llama. This free token
+                    counter uses gpt-tokenizer, a production-grade BPE tokenizer that runs entirely in your browser —
+                    your text never leaves your device. Use it to check prompt size before API calls, estimate costs,
+                    optimize prompts to fit context windows, and debug tokenization by viewing individual token IDs and
+                    decoded strings.
+                </p>
+                <div class="links">
+                    <a href="https://gpt-tokenizer.dev/" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/niieani/gpt-tokenizer" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Image to Text</h2>
+                <p>Upload or paste an image and instantly extract all text from it using Tesseract.js, the most popular
+                    open-source OCR engine. Supports 100+ languages including English, Arabic, Chinese, Japanese,
+                    Korean, Hindi, and more. All processing happens locally in your browser — no signup, no server, no
+                    API calls. Your images stay on your device.</p>
+                <div class="links">
+                    <a href="https://tesseract.projectnaptha.com/" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/naptha/tesseract.js" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <h2>MarkDown File Preview</h2>
+                <p>Write or paste Markdown and instantly see it rendered as HTML with a live preview. Powered by marked,
+                    the most widely used open-source Markdown parser for JavaScript with millions of weekly npm
+                    downloads. Supports full GitHub Flavored Markdown (GFM) — tables, task lists, strikethrough, fenced
+                    code blocks, autolinks, and blockquotes — on top of the CommonMark specification. Switch between
+                    four layout modes: side-by-side, stacked, editor-only, and preview-only, plus fullscreen mode for
+                    distraction-free writing. All processing happens locally in your browser — no signup, no server, no
+                    data sent anywhere.</p>
+                <div class="links">
+                    <a href="https://marked.js.org/" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/markedjs/marked" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+            <div class="card">
+                <h2>ChatGPT</h2>
+                <p>ChatGPT is a generative AI chatbot developed by OpenAI and released on November 30, 2022, designed to
+                    simulate human-like conversation. Based on Generative Pre-trained Transformer (GPT) architecture, it
+                    uses machine learning to process information, create text, write code, and answer complex queries
+                    across multiple languages.</p>
+                <div class="links">
+                    <a href="https://chat.openai.com" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/openai" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Hugging Face</h2>
+                <p>Open-source platform for ML models, datasets, transformers, and AI APIs.</p>
+                <div class="links">
+                    <a href="https://huggingface.co" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/huggingface" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Stable Diffusion</h2>
+                <p>Popular open-source AI image generation model for creative artwork.</p>
+                <div class="links">
+                    <a href="https://stability.ai" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/Stability-AI" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>LangChain</h2>
+                <p>Framework to build LLM applications, RAG systems, and AI workflows.</p>
+                <div class="links">
+                    <a href="https://www.langchain.com" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/langchain-ai/langchain" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Ollama</h2>
+                <p>Run open-source AI models locally on your machine easily.</p>
+                <div class="links">
+                    <a href="https://ollama.com" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/ollama/ollama" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>ComfyUI</h2>
+                <p>Node-based AI workflow interface for Stable Diffusion pipelines.</p>
+                <div class="links">
+                    <a href="https://www.comfy.org" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/comfyanonymous/ComfyUI" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>AutoGPT</h2>
+                <p>Autonomous AI agent framework capable of multi-step reasoning.</p>
+                <div class="links">
+                    <a href="https://agpt.co" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/Significant-Gravitas/AutoGPT" target="_blank"
+                        class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Flowise</h2>
+                <p>Drag-and-drop visual builder for LangChain applications.</p>
+                <div class="links">
+                    <a href="https://flowiseai.com" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/FlowiseAI/Flowise" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Open Interpreter</h2>
+                <p>AI assistant that can run code and automate computer tasks.</p>
+                <div class="links">
+                    <a href="https://openinterpreter.com" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/OpenInterpreter/open-interpreter" target="_blank"
+                        class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>AnythingLLM</h2>
+                <p>Private AI workspace supporting documents and local LLMs.</p>
+                <div class="links">
+                    <a href="https://anythingllm.com" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/Mintplex-Labs/anything-llm" target="_blank"
+                        class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Whisper</h2>
+                <p>Speech recognition model for transcription and multilingual audio.</p>
+                <div class="links">
+                    <a href="https://openai.com/research/whisper" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/openai/whisper" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Gradio</h2>
+                <p>Create beautiful machine learning demos quickly.</p>
+                <div class="links">
+                    <a href="https://gradio.app" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/gradio-app/gradio" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>LM Studio</h2>
+                <p>Run LLMs locally with an elegant desktop interface.</p>
+                <div class="links">
+                    <a href="https://lmstudio.ai" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/lmstudio-ai" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Haystack</h2>
+                <p>Framework for building NLP pipelines and search systems.</p>
+                <div class="links">
+                    <a href="https://haystack.deepset.ai" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/deepset-ai/haystack" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>FastChat</h2>
+                <p>Open platform for training and serving chatbots.</p>
+                <div class="links">
+                    <a href="https://lmsys.org" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/lm-sys/FastChat" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>LlamaIndex</h2>
+                <p>Data framework for LLM apps and document querying.</p>
+                <div class="links">
+                    <a href="https://www.llamaindex.ai" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/run-llama/llama_index" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>InvokeAI</h2>
+                <p>Stable Diffusion toolkit with professional workflow features.</p>
+                <div class="links">
+                    <a href="https://invoke.ai" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/invoke-ai/InvokeAI" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Text Generation WebUI</h2>
+                <p>Powerful interface for running local language models.</p>
+                <div class="links">
+                    <a href="https://oobabooga.github.io" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/oobabooga/text-generation-webui" target="_blank"
+                        class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>OpenWebUI</h2>
+                <p>Modern ChatGPT-style UI for local AI models.</p>
+                <div class="links">
+                    <a href="https://openwebui.com" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/open-webui/open-webui" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>DeepFace</h2>
+                <p>Facial recognition and face analysis framework.</p>
+                <div class="links">
+                    <a href="https://github.com/serengil/deepface" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/serengil/deepface" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>PyTorch</h2>
+                <p>Open-source machine learning framework for AI development.</p>
+                <div class="links">
+                    <a href="https://pytorch.org" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/pytorch/pytorch" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>TensorFlow</h2>
+                <p>Google's machine learning platform for building AI systems.</p>
+                <div class="links">
+                    <a href="https://tensorflow.org" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/tensorflow/tensorflow" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>KoboldAI</h2>
+                <p>Interactive AI storytelling and text-generation platform.</p>
+                <div class="links">
+                    <a href="https://koboldai.org" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/KoboldAI/KoboldAI-Client" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Rasa</h2>
+                <p>Open-source conversational AI framework for chatbots.</p>
+                <div class="links">
+                    <a href="https://rasa.com" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/RasaHQ/rasa" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Leonardo AI</h2>
+                <p>AI image generation platform for artwork, concepts, and design assets.</p>
+                <div class="links">
+                    <a href="https://leonardo.ai" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/leonardo-ai" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>DeepSeek</h2>
+                <p>Open-source AI models for coding, language understanding, and reasoning.</p>
+                <div class="links">
+                    <a href="https://www.deepseek.com" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/deepseek-ai" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Jan AI</h2>
+                <p>Offline AI assistant that runs models locally with privacy-first design.</p>
+                <div class="links">
+                    <a href="https://jan.ai" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/janhq/jan" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Blackbox AI</h2>
+                <p>AI coding assistant for developers, autocomplete, and code generation.</p>
+                <div class="links">
+                    <a href="https://www.blackbox.ai" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/blackboxaiapp" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>OpenCV AI Kit</h2>
+                <p>Computer vision toolkit for AI cameras, object tracking, and edge AI.</p>
+                <div class="links">
+                    <a href="https://opencv.org" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/opencv/opencv" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Sentence Transformers</h2>
+                <p>Embedding and semantic similarity models for NLP applications.</p>
+                <div class="links">
+                    <a href="https://www.sbert.net" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/UKPLab/sentence-transformers" target="_blank"
+                        class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>OpenRouter</h2>
+                <p>Unified API gateway to access multiple AI models in one place.</p>
+                <div class="links">
+                    <a href="https://openrouter.ai" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/OpenRouterTeam" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Qdrant</h2>
+                <p>Vector database optimized for semantic search and AI embeddings.</p>
+                <div class="links">
+                    <a href="https://qdrant.tech" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/qdrant/qdrant" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Chroma DB</h2>
+                <p>AI-native embedding database for LLM and RAG applications.</p>
+                <div class="links">
+                    <a href="https://www.trychroma.com" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/chroma-core/chroma" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Weights & Biases</h2>
+                <p>Experiment tracking and visualization platform for ML engineers.</p>
+                <div class="links">
+                    <a href="https://wandb.ai" target="_blank" class="btn website">Website</a>
+                    <a href="https://github.com/wandb" target="_blank" class="btn github">GitHub</a>
+                </div>
+            </div>
+
+
+
+        </div>
+
+        <footer>
+            <div class="developer-footer">
+                <h3>Developed by Ali Arshad</h3>
+                <p>AI Developer • Full Stack Learner • Open Source Enthusiast</p>
+
+                <div class="social-links">
+                    <a href="https://github.com/ali-arshad-110" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/aliarshad110" target="_blank"><i class="fab fa-linkedin"></i></a>
+                </div>
+
+                <p class="copyright">© 2026 All Rights Reserved | Built with ❤️</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const cards = document.querySelectorAll('.card');
+
+        searchInput.addEventListener('keyup', function () {
+            const searchText = searchInput.value.toLowerCase();
+
+            cards.forEach(card => {
+                const title = card.querySelector('h2').innerText.toLowerCase();
+
+                if (title.includes(searchText)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
